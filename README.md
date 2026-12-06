@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_updater/raw/main/dist/nv_updater_v5.5.1.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nvhelp-en/nv_updater/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_updater plugin
+
+---
 
 
-# ![U](icons/update.png) nv_updater
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_updater* is a plugin providing an *on-demand* update checker for the *novelibre* program and the installed plugins.
 
@@ -16,7 +14,7 @@ The [novelibre](https://github.com/peter88213/novelibre/) Python program helps a
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version 5.63+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.63+
 
 ## Download and install
 
@@ -27,7 +25,8 @@ Download the latest release [nv_updater_v5.5.1.pyz](https://github.com/peter8821
 - Launch *nv_updater_v5.5.1.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_updater_v5.5.1.pyz` (Windows), resp. `python3 nv_updater_v5.5.1.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
